@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/miguel-angel-murcia-ocampo-6375501aa"><img src="https://img.shields.io/badge/LinkedIn-Miguel%20Murcia-0a66c2?logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/miguel-%C3%A1ngel-murcia-ocampo-6375501aa/"><img src="https://img.shields.io/badge/LinkedIn-Miguel%20Murcia-0a66c2?logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://img.shields.io/badge/Villavicencio%2C%20Colombia-remoto%20o%20presencial-orange" alt="Villavicencio, Colombia. Remoto o presencial" />
 </p>
 
